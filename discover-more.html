@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Discover More - Book Your Beauty</title>
+    <style>
+        /* General Styles */
+        /* General Styles */
+/* General Styles */
+/* General Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: #f8f8f8;
+    text-align: center;
+    padding: 3rem 2rem;
+    overflow-x: hidden;
+}
+
+/* Section Title */
+h1 {
+    font-size: 2.5rem;
+    color: #222;
+    margin-bottom: 1.5rem;
+}
+
+p {
+    font-size: 1.2rem;
+    color: #555;
+    margin-bottom: 2rem;
+}
+
+/* Horizontal Scroll Container */
+.discover-content {
+    display: flex;
+    gap: 20px;
+    overflow-x: auto;
+    padding-bottom: 20px;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+    justify-content: center; /* Align center */
+}
+
+.discover-content::-webkit-scrollbar {
+    display: none;
+}
+
+/* Discover Boxes */
+.discover-box {
+    background: #fff;
+    padding: 1.5rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.4s ease-in-out, box-shadow 0.4s ease-in-out;
+    position: relative;
+    overflow: hidden;
+    width: 320px;  /* Fixed width */
+    min-width: 320px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    height: auto; /* Allow cards to expand */
+}
+
+/* Image Full Display */
+.discover-box img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 8px;
+    transition: transform 0.4s ease-in-out;
+}
+
+/* Hover Effects */
+.discover-box:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+.discover-box:hover img {
+    transform: scale(1.1);
+}
+
+/* Headings & Paragraphs */
+.discover-box h3 {
+    font-size: 1.5rem;
+    margin: 1rem 0;
+    color: #333;
+    font-weight: bold;
+}
+
+/* 🔥 FIX: Ensure Text is Fully Visible */
+.discover-box p {
+    font-size: 1rem;
+    color: #666;
+    flex-grow: 1; /* Makes sure text is not cut off */
+    display: block;
+    min-height: 80px; /* Ensure enough space for two lines */
+    padding: 10px;
+    overflow-wrap: break-word;
+    text-align: center;
+}
+
+/* Back to Home Button */
+.back-home {
+    display: inline-block;
+    margin-top: 2rem;
+    padding: 0.8rem 2rem;
+    background: linear-gradient(45deg, #ff5a5f, #ff7b7f);
+    color: #fff;
+    font-size: 1.2rem;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: all 0.3s ease-in-out;
+}
+
+.back-home:hover {
+    background: linear-gradient(45deg, #ff3a3f, #ff5a5f);
+    transform: scale(1.05);
+}
+
+
+
+    </style>
+</head>
+<body>
+    <section class="discover-container">
+        <h1>Discover Your True Beauty</h1>
+        <p>At <strong>Book Your Beauty</strong>, we create stunning looks with expert techniques and premium products.</p>
+        
+        <div class="discover-content">
+            <div class="discover-box">
+                <img src="bridal-makeup.jpg" alt="Bridal Makeup">
+                <h3>Bridal Perfection</h3>
+                <p>Make your big day extra special with our flawless bridal makeup services.</p>
+            </div>
+            <div class="discover-box">
+                <img src="hairstyle.jpg" alt="Party Glam">
+                <h3>Hair Style</h3>
+                <p>Transform Your Look with Stunning Hairstyles!</p>
+            </div>
+            <div class="discover-box">
+                <img src="nailart.jpg" alt="Skincare">
+                <h3>Nail Art</h3>
+                <p>Express Yourself with Gorgeous Nail Art!</p>
+            </div>
+            <div class="discover-box">
+                <img src="henna-art.jpg" alt="Henna Art">
+                <h3>Elegant Henna Art</h3>
+                <p>Adorn your hands with intricate henna designs for any occasion.</p>
+            </div>
+        </div>
+        
+        <a href="index.html" class="back-home">Back to Home</a>
+    </section>
+</body>
+</html>

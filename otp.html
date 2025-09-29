@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>OTP Verification</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-image: url('about2.jpg'); /* Add the background image */
+            background-size: cover; /* Ensure the image covers the entire background */
+            background-position: center; /* Center the background image */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        h2 {
+            color: #333;
+            margin-bottom: 20px;
+        }
+
+        input[type="email"], input[type="text"] {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            font-size: 16px;
+        }
+
+        button {
+            width: 100%;
+            padding: 10px;
+            background-color: #ff00aa;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+            margin: 10px 0;
+        }
+
+        button:hover {
+            background-color: #ff00aa;
+        }
+
+        #message {
+            margin-top: 20px;
+            color: #d9534f;
+            font-size: 14px;
+            text-align: center;
+        }
+
+        .container {
+            background: rgba(248, 246, 247, 0.8); /* Add a semi-transparent background to the container */
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            width: 300px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>Email OTP Verification</h2>
+        <input type="email" id="email" placeholder="Enter your email">
+        <button onclick="sendOTP()">Send OTP</button>
+
+        <input type="text" id="otp" placeholder="Enter OTP">
+        <button onclick="verifyOTP()">Login</button>
+
+        <p id="message"></p>
+    </div>
+
+    <script>
+        async function sendOTP() {
+            const email = document.getElementById("email").value;
+            if (!email) {
+                document.getElementById("message").innerText = "Please enter an email.";
+                return;
+            }
+
+            const response = await fetch("send_otp.php", {
+                method: "POST",
+                headers: { "Content-Type": "application/x-www-form-urlencoded" },
+                body: `email=${encodeURIComponent(email)}`
+            });
+
+            const result = await response.json();
+            document.getElementById("message").innerText = result.success || result.error;
+        }
+
+        async function verifyOTP() {
+            const email = document.getElementById("email").value;
+            const otp = document.getElementById("otp").value;
+
+            const response = await fetch("verify_otp.php", {
+                method: "POST",
+                headers: { "Content-Type": "application/x-www-form-urlencoded" },
+                body: `email=${encodeURIComponent(email)}&otp=${encodeURIComponent(otp)}`
+            });
+
+            const result = await response.json();
+            document.getElementById("message").innerText = result.success || result.error;
+             // Redirect on success
+             if (result.success) {
+                window.location.href = "index.html";
+             }
+        }
+    </script>
+</body>
+</html>

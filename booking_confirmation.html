@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booking Confirmed</title>
+    <link rel="stylesheet" href="service.css">
+</head>
+<body>
+    <div class="confirmation">
+        <h1>Booking Confirmed!</h1>
+        <p>Your payment was successful, and your booking is confirmed.</p>
+        <p><strong>Service:</strong> <span id="service-type"></span></p>
+        <p><strong>Date:</strong> <span id="appointment-date"></span></p>
+        <p><strong>Time:</strong> <span id="appointment-time"></span></p>
+        <p><strong>Payment ID:</strong> <span id="payment-id"></span></p>
+        <a href="index.html">Go to Home</a>
+    </div>
+    <script>
+        const urlParams = new URLSearchParams(window.location.search);
+        document.getElementById('service-type').innerText = urlParams.get('service');
+        document.getElementById('appointment-date').innerText = urlParams.get('date');
+        document.getElementById('appointment-time').innerText = urlParams.get('time');
+        document.getElementById('payment-id').innerText = urlParams.get('payment_id');
+    </script>
+</body>
+</html>

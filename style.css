@@ -1,0 +1,1492 @@
+ @import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=League+Spartan:wght@100;200;300;400;500;600;700;800;900&display=swap');
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+    border: none;
+    outline: none;
+    resize: none;
+}
+
+:root {
+    --color-primary: #fff;
+    --color-secondary: #e86ed6;
+    --color-tertiary: #777;
+    --color-text: #111;
+    --shadow: 0 2px 40px 8px rgba(15, 15, 15, 15);
+    --transition: all .4s ease-in-out;
+    --width-lg: 85%;
+    --width-sm: 95%;
+}
+
+body {
+    font-family: 'Poppins', cursive;
+    font-family: 'Poppins', sans-serif;
+    color: var(--color-text);
+    line-height: 1.7;
+    overflow-x: hidden;
+    background-color: #f8f9fa;
+}
+body, html {
+    overflow-x: hidden;
+    overflow-y: auto;
+}
+
+
+::-webkit-scrollbar {
+    height: .5rem;
+    width: .5rem;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--color-primary);
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--color-secondary);
+}
+
+img {
+    display: block;
+    width: 100%;
+    height: 100vh; /* Ensures full height */
+    object-fit: contain;
+}
+
+
+
+
+a {
+    color: var(--color-text);
+}
+
+span {
+    font-size: .9rem;
+}
+
+h1, h2, h3, h4 {
+    line-height: 1.2;
+}
+
+h1 {
+    font-size: 2.8rem;
+}
+
+h2 {
+    font-size: 2rem;
+}
+
+h3 {
+    font-size: 1.6rem;
+}
+
+h4 {
+    font-size: 1.3rem;
+}
+
+h5 {
+    font-size: 1rem;
+}
+
+.container {
+    margin: 0 auto;
+    width: var(--width-lg);
+}
+
+
+section {
+   
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+section h2 {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+.title{
+    text-align: center;
+    margin-bottom: 4rem;
+}
+.title h2{
+    font-size: 3rem;
+    font-weight: 600;
+    text-transform: capitalize;
+    font-family: 'Dancing Script',cursive;
+    color: var(--color-secondary);
+    display: inline-block;
+    position: relative;
+}
+.title h2::before{
+    position: absolute;
+    font-weight: 400;
+    content: '';
+    bottom: -21%;
+    left: 0;
+    transform: translateY(-50%);
+    width: 11rem;
+    height: .1rem;
+    background:var(--color-secondary);
+}
+
+/* Navbar */
+nav {
+    margin-bottom: 0;
+    background: var(--color-text);
+    color: var(--color-primary) !important;
+}
+
+.logo {
+    color: var(--color-primary);
+    padding: 1rem 0;
+}
+
+.logo div:first-child {
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 2rem;
+    line-height: 1;
+}
+
+.logo div:first-child span {
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 2rem;
+    line-height: 1;
+    color: var(--color-secondary);
+}
+
+.logo div:last-child {
+    line-height: 1;
+    text-transform: uppercase;
+    font-size: .7rem;
+    letter-spacing: .23rem;
+    color: #999;
+}
+
+.nav-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.navlist {
+    display: flex;
+}
+
+.navlist li {
+    text-transform: uppercase;
+    font-size: .9rem;
+    cursor: pointer;
+    color: white;
+    z-index: 111;
+}
+
+.navlist li a {
+    color: var(--color-primary);
+    padding: 2rem;
+    position: relative;
+}
+
+.navlist li a::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    background: var(--color-secondary);
+    height: 0%;
+    width: 100%;
+    border-bottom: .2rem solid var(--color-primary);
+    z-index: -1;
+    transition: var(--transition);
+    opacity: 0;
+    visibility: hidden;
+}
+
+.navlist li a:hover::before,
+.navlist li a:active::before {
+    height: 95%;
+    opacity: 1;
+    visibility: visible;
+}
+
+.menu-btn .lnr {
+    font-size: 1.1rem;
+    display: none;
+}
+
+.nav-icons {
+    display: flex;
+    gap: 2rem;
+}
+
+.nav-icons .lnr {
+    font-size: 1.1rem;
+    cursor: pointer;
+}
+
+.nav-icons .lnr:hover {
+    color: var(--color-secondary);
+}
+
+.home {
+    position: relative;
+    width: 100%;
+    height: 100vh; /* Ensures full viewport height */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    overflow: hidden;
+}
+
+
+.home .overlay {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to bottom, rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.3));
+    z-index: 1;
+}
+
+.text-content {
+    font-family: 'Playfair Display', serif; /* Elegant font for headings */
+    text-align: center;
+    color: #fff;
+    max-width: 700px;
+    margin: auto;
+    z-index: 10;
+}
+
+.text-content h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 3.5rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: #ff6b81; /* A stylish pink-red shade */
+    text-shadow: 3px 3px 10px rgba(0, 0, 0, 0.7);
+    letter-spacing: 2px;
+}
+
+.text-content p {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.3rem;
+    font-weight: 300;
+    color: #f8f9fa;
+    margin-top: 15px;
+    letter-spacing: 1px;
+}
+
+
+.text-content .btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 25px;
+    font-size: 1rem;
+    font-weight: bold;
+    background: #ff4081;
+    color: white;
+    border-radius: 25px;
+    transition: 0.3s;
+}
+
+.text-content .btn:hover {
+    background: #ff4081;
+    transform: scale(1.1);
+}
+
+/* Image Slider */
+.image-slider {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+}
+
+.image-slider img {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0;
+    transition: opacity 5s ease-in-out;
+    border-radius: 15px;
+    object-position: top left;
+    animation: moveUpDownLeftRight 5s infinite alternate ease-in-out;
+}
+
+@keyframes moveUpDownLeftRight {
+    0% {
+        object-position: top left;
+    }
+    100% {
+        object-position: bottom right;
+    }
+}
+
+
+#chatbot-container {
+    background-color: #f7f7f7 !important;
+}
+
+#chatbot-container {
+    position: absolute;  /* Test if 'absolute' works better than 'fixed' */
+    bottom: 20px;
+    right: 20px;
+    width: 300px;
+    background-color: #f7f7f7;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    font-family: Arial, sans-serif;
+    z-index: 9999;
+}
+
+
+#chatbot-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    background-color: #007bff;
+    color: white;
+    border-radius: 10px 10px 0 0;
+}
+
+#chatbot-header h3 {
+    margin: 0;
+    font-size: 16px;
+}
+
+#chatbot-header button {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+#chatbot-body {
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    height: 300px;
+    overflow-y: auto;
+    display: none;
+}
+
+#chatbot-messages {
+    flex: 1;
+    margin-bottom: 10px;
+}
+
+.message {
+    padding: 8px;
+    margin-bottom: 8px;
+    border-radius: 5px;
+    max-width: 70%;
+}
+
+.user-message {
+    align-self: flex-end;
+    background-color: #007bff;
+    color: white;
+}
+
+.bot-message {
+    align-self: flex-start;
+    background-color: #e1e1e1;
+    color: black;
+}
+
+#chatbot-input {
+    display: flex;
+}
+
+#user-input {
+    flex: 1;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+#send-btn {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 8px 10px;
+    cursor: pointer;
+    margin-left: 5px;
+}
+.chatbot {
+    position: fixed; /* or absolute depending on your layout */
+    bottom: 20px; /* adjust as needed */
+    right: 20px; /* adjust as needed */
+    z-index: 9999; /* Ensure it’s higher than other elements */
+}
+.about-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 50px;
+    background: linear-gradient(135deg, #ffe3e3, #ffb6c1);
+    border-radius: 10px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.about-left {
+    width: 50%;
+    padding: 20px;
+}
+
+.about-left h2 {
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: #b33656;
+    font-family: "Playfair Display", serif;
+}
+
+.about-left p {
+    font-size: 1.2rem;
+    color: #555;
+    line-height: 1.6;
+    font-family: "Poppins", sans-serif;
+}
+
+.btn {
+    display: inline-block;
+    background: #b33656;
+    color: white;
+    padding: 12px 20px;
+    font-size: 1rem;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    background: #8e2e47;
+}
+
+.about-right {
+    width: 45%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Import Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;600&family=Great+Vibes&display=swap');
+
+/* Ensure full width and height */
+.full-width-section {
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(to bottom, #ffc0cb, #f8a1b0); /* Soft Pink Gradient */
+    padding: 5rem 10%;
+    box-sizing: border-box;
+}
+
+/* Adjust content layout */
+.full-width-content {
+    max-width: 1400px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 4rem; /* Increased spacing */
+}
+
+/* Title Styling */
+.full-width-text h2 {
+    font-family: "Great Vibes", cursive;
+    font-size: 3.5rem; /* Increased size */
+    color: #e60073;
+    font-weight: bold;
+}
+
+/* Paragraph Styling */
+.full-width-text p {
+    font-family: "Poppins", sans-serif;
+    font-size: 1.2rem;
+    color: #333;
+    font-weight: 400;
+    line-height: 1.6;
+}
+
+/* Button Styling */
+.full-width-text a {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 14px 22px;
+    font-family: "Poppins", sans-serif;
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: white;
+    background: #e60073;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: 0.3s ease-in-out;
+}
+
+.full-width-text a:hover {
+    background: #ff005d;
+}
+
+/* Increased Image Size */
+.full-width-image img {
+    max-width: 900px; /* Increased from 400px */
+    height: auto;
+    border-radius: 16px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Responsive Adjustments */
+@media (max-width: 1024px) {
+    .full-width-content {
+        flex-direction: column;
+        text-align: center;
+    }
+    .full-width-image img {
+        max-width: 100%; /* Full width for smaller screens */
+    }
+}
+
+/* Services Section */
+.services {
+    background: #f9f9f9;
+    padding: 5rem 0;
+    text-align: center;
+}
+
+/* Section Title */
+.title h2 {
+    font-size: 3rem;
+    font-weight: 700;
+    color: #222;
+    margin-bottom: 3rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+/* Service Container */
+.services-container {
+    display: flex;
+    gap: 2rem;
+    padding: 0 5%;
+    justify-content: center;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    white-space: nowrap;
+    scrollbar-width: none; /* Hides scrollbar */
+}
+
+/* Service Card */
+.services-container .col {
+    min-width: 320px;
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease-in-out;
+    text-align: center;
+    position: relative;
+    scroll-snap-align: center;
+}
+
+/* Full Images */
+.services-container .col img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    transition: transform 0.4s ease-in-out;
+}
+
+/* Move Up-Down Effect */
+.services-container .col:hover img {
+    transform: translateY(-10px); /* Moves image up */
+}
+
+/* Service Info */
+.services-container .col .info {
+    padding: 1.5rem;
+    background: rgba(255, 255, 255, 0.95);
+    transition: background 0.3s ease-in-out;
+}
+
+/* Service Title */
+.services-container .col h4 {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #333;
+    margin-bottom: 1rem;
+    transition: color 0.3s ease-in-out;
+}
+
+/* Price List */
+.services-container .col ul {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    font-size: 1.4rem;
+    font-weight: bold;
+    list-style: none;
+    padding: 0;
+    color: #555;
+}
+
+/* Discounted Price */
+.services-container ul .dis {
+    text-decoration: line-through;
+    color: #ff4b5c;
+}
+
+/* Book Now Button */
+.services-container .col a {
+    display: inline-block;
+    margin-top: 1.2rem;
+    font-size: 1.2rem;
+    padding: 0.8rem 1.6rem;
+    border-radius: 8px;
+    font-weight: 700;
+    color: white;
+    background: linear-gradient(to right, #ff416c, #ff4b2b);
+    text-decoration: none;
+    transition: all 0.3s ease-in-out;
+}
+
+/* Button Hover Effect */
+.services-container .col a:hover {
+    background: linear-gradient(to right, #ff4b2b, #ff416c);
+    transform: scale(1.05);
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+    .services-container {
+        overflow-x: auto;
+    }
+}
+
+@media (max-width: 768px) {
+    .services-container {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
+
+.shop{
+    background: url(section1.png);
+    padding: 3rem 0;
+    margin-bottom: 0; /* Remove extra bottom spacing */
+    display: flex; /* Ensure structured alignment */
+    flex-wrap: wrap;
+    justify-content: center;
+}
+.shop .swiper-slide{
+    margin-bottom: 2rem;
+}
+.shop .swiper-slidw .box{
+    text-align: center;
+}
+.shop .swiper-slide .image{
+    padding: 1rem .2rem 2rem;
+    background: var(--color-primary);
+    position: relative;
+}
+.shop .image img{
+    height: 266px;
+    width: 266px;
+    padding: 2rem;
+    margin: auto;
+}
+.shop .swiper-slide .add{
+    position: absolute;
+    bottom: -3rem;
+    left: 0;
+    background: var(--color-tertiary);
+    color: var(--color-primary);
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 11;
+    transition: var(--transition);
+    opacity: 0;
+    visibility: hidden;
+}
+.shop .swiper-slide .add .lnr{
+    padding: 1rem;
+    font-weight: 500;
+    cursor: pointer;
+}
+.shop .swiper-slide .info{
+    padding: 2rem 1rem 1rem;
+    z-index: 1;
+    transition: var(--transition);
+    position: relative;
+    top: -1rem;
+}
+.shop .swiper-slide .info p{
+    color: var(--color-tertiary);
+    font-size: 1.1rem;
+}
+.shop .swiper-slide .info h4{
+    font-weight: 300;
+}
+.shop .swiper-slide .info span{
+    color: var(--color-tertiary);
+    font-size: 1rem;
+}
+.shop .swiper-slide:hover .add{
+   opacity: 1;
+   visibility: visible;
+   bottom: -1rem;
+}
+.shop .swiper-slide .add .lnr:hover{
+    color: var(--color-secondary);
+    background: var(--color-primary);
+}
+.shop .swiper-slide:hover .info{
+    box-shadow: var(--shadow);
+    background: var(--color-primary);
+    top: 0;
+}
+
+
+/* Experts*/
+.experts-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); /* Responsive grid */
+    gap: 1rem;
+    justify-content: center; /* Center align items */
+    align-items: stretch; /* Ensure boxes align properly */
+}
+
+.experts .box .image {
+    position: relative;
+    width: 100%;
+    overflow: hidden; /* Prevents layout breaking */
+    padding: 1rem; /* Adds spacing inside */
+}
+.experts .box {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    padding: 1rem;
+    background: var(--color-primary);
+    box-shadow: var(--shadow);
+    border-radius: 10px;
+}
+
+
+.experts .box .image img {
+    width: 100%; /* Ensures full container width */
+    height: auto; /* Maintains aspect ratio */
+    object-fit: cover;
+    transition: var(--transition);
+}
+
+
+.experts .image span {
+    position: absolute;
+    top: 0;
+    left: 0;
+    background: rgba(225, 225, 225, 0.8);
+    height: 100%;
+    width: 100%;
+    transition: var(--transition);
+    visibility: hidden;
+    opacity: 0;
+}
+
+.experts .box:hover .image span {
+    visibility: visible;
+    opacity: 1;
+}
+
+.experts .box:hover .image img {
+    filter: grayscale(0);
+}
+@media (max-width: 768px) {
+    .experts-container {
+        grid-template-columns: repeat(2, 1fr); /* 2 columns on tablets */
+    }
+}
+
+@media (max-width: 480px) {
+    .experts-container {
+        grid-template-columns: 1fr; /* Single column on mobile */
+    }
+}
+
+/* blog  */
+.blog-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    justify-content: center; /* Centers content */
+    align-items: stretch; /* Ensures uniform height */
+}
+
+.blog-container .box {
+    width: calc(50% - 1rem);
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    overflow: hidden; /* Prevents layout breaking */
+}
+
+.blog-container .box .image {
+    position: relative;
+    width: 100%;
+}
+
+.blog-container .box .image img {
+    transition: var(--transition);
+    filter: grayscale(1);
+    width: 100%; /* Ensures image fits the container */
+    height: auto;
+    object-fit: cover;
+}
+
+.blog-container .box:hover img {
+    filter: grayscale(0);
+}
+
+.blog-container .tag {
+    position: absolute;
+    top: -2rem; /* Adjusted for better placement */
+    left: 1rem;
+    color: var(--color-primary);
+    background: var(--color-secondary);
+    border: .3rem solid var(--color-primary);
+    padding: 1rem 2rem;
+    line-height: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.blog-container .tag span:first-child {
+    font-size: 2rem;
+    font-weight: 600;
+}
+
+.blog-container .tag span:last-child {
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+
+.blog-container .box .detail {
+    width: 100%;
+    padding: 2rem;
+    position: relative;
+    background: var(--color-primary);
+    transition: var(--transition);
+    top: -2rem; /* Reduced to avoid misalignment */
+}
+
+.blog-container .box .respnc {
+    padding: .7rem 0; /* Fixed the typo (`o` → `0`) */
+    display: flex;
+    gap: 1.5rem;
+}
+
+.blog-container .box:hover .detail {
+    box-shadow: var(--shadow);
+}
+
+/* Responsive Fixes */
+@media (max-width: 768px) {
+    .blog-container .box {
+        width: 100%; /* Full width on smaller screens */
+    }
+}
+
+.contact{
+    background:#f6f9f9 ;
+}
+.contact-container .title{
+    text-align: start;
+}
+.contact-container{
+    display: flex;
+    gap: 2rem;
+    flex-wrap: wrap;
+}
+.contact-container .left{
+    width: calc(60% - 2rem);
+}
+.contact-container .right{
+    width: calc(40% - 2rem);
+}
+.contact-form .form-name{
+    display: flex;
+    width: 100%;
+    gap: 1rem;
+}
+.contact-container .contact-form input,
+.contact-container .contact-form textarea
+{
+    border: .1rem solid var(--color-secondary);
+    width: 100%;
+    padding: 1rem;
+    margin: .5rem 0;
+}
+.contact-container .contact-form .btn{
+    position: relative;
+    padding: 1.5rem;
+    cursor: pointer;
+    z-index:11;
+    border: .1rem solid var(--color-secondary);
+    background: none;
+    transition: var(--transition);
+}
+.contact-form .btn span{
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    background: var(--color-secondary);
+    height: 0;
+    width: 100%;
+    border-bottom: .2rem solid var(--color-text) ;
+    transition: var(--transition);
+    z-index: -1;
+    opacity: 0;
+    visibility: hidden;
+}
+.contact-form .btn:hover span{
+    opacity: 1;
+    visibility:visible;
+    height: 100%;
+}
+.contact-form .btn:hover{
+    color: var(--color-primary);
+}
+.contact-container .right p{
+    margin: 1rem 0;
+}
+.contact-container .right span{
+    font-weight: 500;
+    font-size: 1rem;
+
+}
+
+footer{
+    box-shadow: var(--shadow);
+    padding: 4rem 0;
+}
+.footer-container{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 2rem;
+}
+.footer-container .logo div:first-child{
+    color: var(--color-text);
+}
+.footer-container .box:first-child p{
+    padding: 1rem 0;
+}
+.footer-container .box p{
+    color: var(--color-tertiary);
+}
+.footer-container .box h4{
+    margin-bottom: 1.8rem;
+}
+.footer-container .box ul li{
+    margin-bottom: .5rem;
+}
+.footer-container .box ul li a{
+    color: var(--color-tertiary);
+}
+.footer-container .box .newsletter{
+    display: flex;
+    padding: 2rem 0;
+}
+.footer-container .box .newsletter input{
+    height: 3rem;
+    width: 20rem;
+    padding: .6rem;
+    background: #eee;
+}
+.footer-container .newsletter .btn{
+    padding: .6rem;
+    height: 3rem;
+    width: 3rem;
+    margin: 0;
+    border: 0;
+    border-radius: 0 50% 50% 50%;
+    position: relative;
+    left: -2rem;
+    background: var(--color-secondary);
+    color: var(--color-primary);
+    cursor: pointer;
+}
+.footer-container .box .social{
+    display: flex;
+    align-items: center;
+    gap: .8rem;
+    margin: 2rem 0;
+}
+.footer-container .box .social i{
+    height: 2.2rem;
+    width: 2.2rem;
+    border-radius: 50%;
+    display: flex;
+    align-content: center;
+    background: var(--color-secondary);
+    color: var(--color-primary);
+    cursor: pointer;
+}
+.footer-container .box .social i:hover{
+    background: var(--color-primary);
+    color: var(--color-secondary);
+    box-shadow: var(--shadow);
+}
+.copyright{
+    text-align: center;
+}
+/* --Responsive | Tablet -- */
+@media (max-width: 1050px) {
+    .menu-btn .lnr {
+        display: block; /* Ensure the menu button is visible */
+    }
+    
+    nav .navlist {
+        flex-direction: column;
+        position: absolute;
+        top: 4.7rem;
+        right: 5rem;
+        width: 22rem;
+        background: var(--color-text); /* Ensure this variable is defined */
+        z-index: 11;
+        display: none; 
+        opacity: 0; 
+        transition: var(--transition); /* Ensure this variable is defined */
+    }
+    
+    nav .navlist.active {
+        display: flex;
+        opacity: 1; /* Make it visible when active */
+    }
+    
+    nav .navlist li a {
+        display: inline-block;
+        width: 100%;
+        padding: 1rem 0;
+        text-align: center;
+    }
+    
+    h1 {
+        font-size: 2.2rem; /* Heading sizes for tablet */
+    }
+    
+    h2 {
+        font-size: 1.7rem; 
+    }
+    
+    h3 {
+        font-size: 1.3rem; 
+    }
+    
+    section {
+        padding: 3rem 0; /* Padding for sections */
+    }
+    
+    .about-container .left .content {
+        left: 2.2rem; 
+    }
+    
+    .about-container .right .image {
+        margin-left: -4rem; 
+    }
+    
+    .services-container,
+    .experts-container { /* Fixed missing comma */
+        grid-template-columns: repeat(3, 1fr); /* Three columns layout */
+    }
+
+    .contact-container .right p {
+        margin: .5rem 0; /* Margin for contact text */
+    }
+}
+
+@media (max-width: 824px) {
+    .title h2 {
+        font-size: 2.7rem; /* Title size adjustment for smaller tablets */
+    }
+    
+    .about-container {
+        grid-template-columns: 1fr; /* Single column layout */
+    }
+    
+    .about-container .left {
+        height: 100vh; /* Full height for the left section */
+    }
+    
+    .services-container,
+    .experts-container {
+        grid-template-columns: 1fr 1fr; /* Two columns layout */
+    }
+    
+    .blog-container .box {
+        width: 100%; /* Full width for blog boxes */
+    }
+    
+    .contact-container .col {
+        width: 100%; /* Full width for contact columns */
+    }
+    
+    .footer-container {
+        grid-template-columns: 1fr 1fr; /* Two columns for footer */
+    }
+}
+
+/* ---Responsive | Mobile--- */
+@media (max-width: 660px) {
+    .home h1 {
+        font-size: 3rem; /* Ensure this matches your design requirements */
+    }
+
+    .container {
+        width: var(--width-sm); /* Ensure --width-sm is defined */
+    }
+
+    .home .swiper-slide .content {
+        transform: translate(0, 70%);
+        text-align: center;
+    }
+
+    .home .contact p {
+        margin: 1rem 0.5rem; /* Consider using a consistent unit */
+    }
+
+    .home .home-search input {
+        height: 3rem;
+        max-width: 18rem;
+    }
+
+    .home .home-search .btn {
+        height: 3rem;
+        width: 3rem;
+        padding: 1rem; /* Check if padding is appropriate for button size */
+        left: -3rem;
+        top: 0.09rem;
+    }
+
+    .home .swiper-button-next::after,
+    .home .swiper-button-prev::after {
+        top: -15rem; /* Ensure the buttons are positioned correctly */
+    }
+
+    .services-container,
+    .experts-container {
+        grid-template-columns: 1fr; /* Single column layout on mobile */
+    }
+
+    .testimonial .swiper-slide .profile {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 2rem; /* Adjust gap as needed for spacing */
+    }
+
+    .footer-container {
+        grid-template-columns: 1fr; /* Single column layout for footer */
+    }
+}
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Navigation Icons */
+.nav-icons {
+    .nav-icons span,
+    .add span {
+        background: transparent;
+        padding: 10px;
+        border-radius: 50%;
+        font-size: 20px;
+        cursor: pointer;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        transition: background-color 0.3s ease, color 0.3s ease;
+    }
+}
+
+/* General Styling for Icons */
+.nav-icons span,
+.add span {
+    padding: 10px;
+    font-size: 20px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+/* Default Heart and Cart Icons */
+.nav-icons .lnr-heart,
+.add .lnr-heart,
+.nav-icons .lnr-cart,
+.add .lnr-cart {
+    color: gray;
+    fill: none; /* Ensure the icons are outlined by default */
+    stroke: gray;
+    stroke-width: 2px;
+}
+
+/* Filled Heart and Cart */
+.nav-icons .lnr-heart.filled,
+.add .lnr-heart.filled,
+.nav-icons .lnr-cart.filled,
+.add .lnr-cart.filled {
+    color: crimson;
+    fill: crimson; /* Fill the icon with red */
+    stroke: crimson;
+}
+
+
+/* Hover Styles */
+
+
+
+
+
+/* Shop Section */
+.shop-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.shop-container .title h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 2rem;
+    color: #333;
+}
+
+.swiper-slide .box {
+    background: #fff;
+    border: 1px solid #eee;
+    border-radius: 10px;
+    padding: 15px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.swiper-slide .box:hover {
+    transform: translateY(-10px);
+    box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.box .image {
+    position: relative;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.box .image img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.box .image .add {
+    position: absolute;
+    bottom: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 10px;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.box .image:hover .add {
+    opacity: 1;
+}
+
+.add span {
+    background: #fff;
+    padding: 10px;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 20px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.add span:hover {
+    background: crimson;
+    color: #fff;
+}
+
+.add a {
+    display: none;
+}
+
+.info {
+    text-align: center;
+}
+
+.info p {
+    color: #777;
+    margin-bottom: 5px;
+    font-size: 14px;
+}
+
+.info h3 {
+    font-size: 18px;
+    color: #333;
+    margin-bottom: 5px;
+}
+
+.info span {
+    color: crimson;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+/* Modals */
+.modal {
+    display: none;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 80%;
+    max-width: 400px;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    z-index: 1000;
+}
+
+.modal-content {
+    padding: 20px;
+    text-align: center;
+}
+
+.modal-content h2 {
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+    color: #333;
+}
+
+.modal-content ul {
+    list-style: none;
+    margin-bottom: 15px;
+}
+
+.modal-content ul li {
+    padding: 10px;
+    border-bottom: 1px solid #eee;
+    color: #555;
+}
+
+.modal-content button {
+    background: crimson;
+    color: #fff;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+}
+
+.modal-content button:hover {
+    background: darkred;
+}
+
+/* Modal Close Button */
+#close-wishlist,
+#close-cart {
+    background: #eee;
+    color: #333;
+    margin-top: 10px;
+}
+
+#close-wishlist:hover,
+#close-cart:hover {
+    background: #ccc;
+}
+
+/* Backdrop for Modals */
+.modal::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: -1;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .shop-container .title h2 {
+        font-size: 1.5rem;
+    }
+
+    .swiper-slide .box {
+        padding: 10px;
+    }
+
+    .info h3 {
+        font-size: 16px;
+    }
+
+    .modal {
+        width: 90%;
+    }
+}
+
+
+/* Style for all input fields */
+.input-field {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+/* Style for the textarea to align with input fields */
+textarea.input-field {
+    resize: none;
+    height: 150px; /* Adjust as needed */
+}
+
+/* Adjust the button style */
+.btn {
+    background-color: #d50000;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.btn:hover {
+    background-color: #a30000; /* Slightly darker shade on hover */
+}

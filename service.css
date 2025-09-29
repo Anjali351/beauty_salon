@@ -1,0 +1,139 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    background: #333;
+    color: #fff;
+    padding: 1rem 0;
+    text-align: center;
+}
+
+.logo {
+    font-size: 1.5rem;
+    text-transform: uppercase;
+    color: #e86ed6;
+}
+
+/* Booking Details Section */
+.booking-details {
+    padding: 2rem 1rem;
+    max-width: 600px;
+    margin: auto;
+}
+
+.booking-details h1 {
+    text-align: center;
+    color: #e86ed6;
+    margin-bottom: 1.5rem;
+}
+
+.client-info,
+.appointment-info,
+.service-info,
+.payment {
+    margin-bottom: 1.5rem;
+}
+
+label {
+    display: block;
+    margin-bottom: .5rem;
+    font-weight: bold;
+}
+
+input[type="text"],
+input[type="date"],
+input[type="time"] {
+    width: 100%;
+    padding: .8rem;
+    font-size: 1rem;
+    border-radius: .3rem;
+    border: 1px solid #ccc;
+    margin-bottom: 1rem;
+}
+
+.service-info h3 {
+    color: #333;
+    font-weight: bold;
+}
+
+.service-info p {
+    margin: .5rem 0;
+}
+
+.price {
+    font-weight: bold;
+    color: #333;
+}
+
+.discounted {
+    text-decoration: line-through;
+    color: #777;
+    margin-left: .5rem;
+}
+
+.status {
+    color: green;
+}
+
+.discount {
+    color: #e86ed6;
+}
+
+/* Payment Options */
+.payment-btn {
+    background: #e86ed6;
+    color: #fff;
+    padding: .8rem;
+    width: 100%;
+    border: none;
+    border-radius: .3rem;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background .3s ease;
+}
+
+.payment-btn:hover {
+    background: #c75eb8;
+}
+
+.payment-options {
+    display: none;
+    gap: 1rem;
+    margin-top: 1rem;
+    flex-direction: column;
+}
+
+.payment-options button {
+    background: #333;
+    color: #fff;
+    padding: .8rem;
+    border: none;
+    border-radius: .3rem;
+    width: 100%;
+    cursor: pointer;
+    transition: background .3s ease;
+}
+
+.payment-options button:hover {
+    background: #555;
+}
+
+/* Footer */
+footer {
+    background: #333;
+    color: #fff;
+    text-align: center;
+    padding: 1rem;
+    margin-top: 2rem;
+}

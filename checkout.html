@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Checkout</title> 
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background: linear-gradient(to right, #ff758c, #ff7eb3);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        header {
+            width: 100%;
+            background: rgba(255, 255, 255, 0.2);
+            padding: 15px 0;
+            text-align: center;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .logo {
+            color: white;
+            font-size: 24px;
+            font-weight: 700;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        .logo:hover {
+            color: #ffebee;
+            letter-spacing: 1px;
+        }
+
+        .checkout {
+            background: white;
+            padding: 25px;
+            width: 100%;
+            max-width: 500px;
+            border-radius: 15px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+            text-align: center;
+            transition: transform 0.3s ease-in-out;
+        }
+
+        .checkout:hover {
+            transform: scale(1.02);
+        }
+
+        h1 {
+            font-size: 24px;
+            margin-bottom: 20px;
+            color: #333;
+        }
+
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        label {
+            font-weight: 600;
+            text-align: left;
+            display: block;
+            color: #555;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 10px;
+            font-size: 16px;
+            border: 2px solid #ddd;
+            border-radius: 8px;
+            transition: all 0.3s ease;
+            outline: none;
+        }
+
+        input:focus, textarea:focus {
+            border-color: #ff758c;
+            box-shadow: 0 0 8px rgba(255, 117, 140, 0.5);
+        }
+
+        .payment {
+            margin-top: 20px;
+        }
+
+        .payment h3 {
+            font-size: 18px;
+            color: #444;
+            margin-bottom: 10px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 20px;
+            font-size: 16px;
+            font-weight: bold;
+            color: white;
+            background: #f906b8;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            text-decoration: none;
+            transition: 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        .btn::after {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: rgba(255, 255, 255, 0.2);
+            transition: 0.4s ease-in-out;
+        }
+
+        .btn:hover::after {
+            left: 100%;
+        }
+
+        footer {
+            margin-top: 20px;
+            color: white;
+            font-size: 14px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <nav>
+        <a href="index.html" class="logo">Book Your Beauty</a>
+    </nav>
+</header>
+
+<section class="checkout">
+    <div class="container">
+        <h1>Product Checkout</h1>
+
+        <form action="razorpay_product.php" method="POST" id="checkout-form">
+            <label for="client-name">Full Name:</label>
+            <input type="text" id="client-name" name="client_name" required>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="phone">Phone Number:</label>
+            <input type="text" id="phone" name="phone_number" required>
+
+            <label for="address">Address:</label>
+            <textarea id="address" name="address" required></textarea>
+
+            <label for="product-name">Product:</label>
+            <input type="text" id="product-name" name="product_name" readonly>
+
+            <label for="price">Price:</label>
+            <input type="number" id="price" name="price" readonly>
+
+            <label for="quantity">Quantity:</label>
+            <input type="number" id="quantity" name="quantity" value="1" min="1">
+
+            <label for="total-price">Total Price:</label>
+            <input type="number" id="total-price" name="total_price" readonly>
+
+            <div class="payment">
+                <h3>Payment Options</h3>
+                <button type="button" id="pay-now" class="btn">Proceed to Payment</button>
+            </div>
+
+            <input type="hidden" id="razorpay_payment_id" name="razorpay_payment_id">
+        </form>
+    </div>
+</section>
+
+<footer>
+    <p>&copy; 2025 Beauty Salon. All rights reserved.</p>
+</footer>
+
+<script src="https://checkout.razorpay.com/v1/checkout.js"></script> 
+<script>
+    document.addEventListener("DOMContentLoaded", function () {
+        const params = new URLSearchParams(window.location.search);
+        const productName = decodeURIComponent(params.get('name') || "Unknown Product");
+        const price = parseFloat(params.get('price')) || 0;
+
+        document.getElementById('product-name').value = productName;
+        document.getElementById('price').value = price.toFixed(2);
+        document.getElementById('total-price').value = price.toFixed(2);
+
+        document.getElementById('quantity').addEventListener('input', function () {
+            document.getElementById('total-price').value = (price * this.value).toFixed(2);
+        });
+
+        document.getElementById('pay-now').onclick = function (e) {
+            e.preventDefault();
+            const totalAmount = parseFloat(document.getElementById('total-price').value);
+            if (totalAmount <= 0) {
+                alert("Invalid total price!");
+                return;
+            }
+
+            const options = {
+                "key": "rzp_test_6YSRvlHy6dDn8k",
+                "amount": totalAmount * 100,
+                "currency": "INR",
+                "name": "Your Beauty Salon",
+                "description": productName,
+                "image": "https://example.com/logo.png",
+                "handler": function (response) {
+                    alert("Payment Successful! Payment ID: " + response.razorpay_payment_id);
+                    document.getElementById('razorpay_payment_id').value = response.razorpay_payment_id;
+                    document.getElementById('checkout-form').submit();
+                },
+                "theme": { "color": "#F37254" }
+            };
+
+            new Razorpay(options).open();
+        };
+    });
+</script>
+</body>
+</html>

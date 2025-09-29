@@ -1,0 +1,288 @@
+[31-Jan-2025 05:17:29 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'expiry_time' in 'field list' in C:\xampp\htdocs\beauty_salon\send_otp.php:27
+Stack trace:
+#0 C:\xampp\htdocs\beauty_salon\send_otp.php(27): mysqli->prepare('INSERT INTO otp...')
+#1 {main}
+  thrown in C:\xampp\htdocs\beauty_salon\send_otp.php on line 27
+[31-Jan-2025 08:56:24 UTC] Email: Vp7506591378@gmail.com, OTP: 339024, Current Time: 1738313784
+[31-Jan-2025 08:56:24 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'is_used' in 'where clause' in C:\xampp\htdocs\beauty_salon\verify_otp.php:24
+Stack trace:
+#0 C:\xampp\htdocs\beauty_salon\verify_otp.php(24): mysqli->prepare('SELECT * FROM o...')
+#1 {main}
+  thrown in C:\xampp\htdocs\beauty_salon\verify_otp.php on line 24
+[31-Jan-2025 08:56:28 UTC] Email: Vp7506591378@gmail.com, OTP: 339024, Current Time: 1738313788
+[31-Jan-2025 08:56:28 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'is_used' in 'where clause' in C:\xampp\htdocs\beauty_salon\verify_otp.php:24
+Stack trace:
+#0 C:\xampp\htdocs\beauty_salon\verify_otp.php(24): mysqli->prepare('SELECT * FROM o...')
+#1 {main}
+  thrown in C:\xampp\htdocs\beauty_salon\verify_otp.php on line 24
+[31-Jan-2025 08:56:29 UTC] Email: Vp7506591378@gmail.com, OTP: 339024, Current Time: 1738313789
+[31-Jan-2025 08:56:29 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'is_used' in 'where clause' in C:\xampp\htdocs\beauty_salon\verify_otp.php:24
+Stack trace:
+#0 C:\xampp\htdocs\beauty_salon\verify_otp.php(24): mysqli->prepare('SELECT * FROM o...')
+#1 {main}
+  thrown in C:\xampp\htdocs\beauty_salon\verify_otp.php on line 24
+[31-Jan-2025 08:56:30 UTC] Email: Vp7506591378@gmail.com, OTP: 339024, Current Time: 1738313790
+[31-Jan-2025 08:56:30 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'is_used' in 'where clause' in C:\xampp\htdocs\beauty_salon\verify_otp.php:24
+Stack trace:
+#0 C:\xampp\htdocs\beauty_salon\verify_otp.php(24): mysqli->prepare('SELECT * FROM o...')
+#1 {main}
+  thrown in C:\xampp\htdocs\beauty_salon\verify_otp.php on line 24
+[31-Jan-2025 08:56:30 UTC] Email: Vp7506591378@gmail.com, OTP: 339024, Current Time: 1738313790
+[31-Jan-2025 08:56:30 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'is_used' in 'where clause' in C:\xampp\htdocs\beauty_salon\verify_otp.php:24
+Stack trace:
+#0 C:\xampp\htdocs\beauty_salon\verify_otp.php(24): mysqli->prepare('SELECT * FROM o...')
+#1 {main}
+  thrown in C:\xampp\htdocs\beauty_salon\verify_otp.php on line 24
+[31-Jan-2025 08:56:33 UTC] Email: Vp7506591378@gmail.com, OTP: 339024, Current Time: 1738313793
+[31-Jan-2025 08:56:33 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'is_used' in 'where clause' in C:\xampp\htdocs\beauty_salon\verify_otp.php:24
+Stack trace:
+#0 C:\xampp\htdocs\beauty_salon\verify_otp.php(24): mysqli->prepare('SELECT * FROM o...')
+#1 {main}
+  thrown in C:\xampp\htdocs\beauty_salon\verify_otp.php on line 24
+[31-Jan-2025 08:56:50 UTC] Email: Vp7506591378@gmail.com, OTP: 33902, Current Time: 1738313810
+[31-Jan-2025 08:56:50 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'is_used' in 'where clause' in C:\xampp\htdocs\beauty_salon\verify_otp.php:24
+Stack trace:
+#0 C:\xampp\htdocs\beauty_salon\verify_otp.php(24): mysqli->prepare('SELECT * FROM o...')
+#1 {main}
+  thrown in C:\xampp\htdocs\beauty_salon\verify_otp.php on line 24
+[31-Jan-2025 08:56:51 UTC] Email: Vp7506591378@gmail.com, OTP: 33902, Current Time: 1738313811
+[31-Jan-2025 08:56:51 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'is_used' in 'where clause' in C:\xampp\htdocs\beauty_salon\verify_otp.php:24
+Stack trace:
+#0 C:\xampp\htdocs\beauty_salon\verify_otp.php(24): mysqli->prepare('SELECT * FROM o...')
+#1 {main}
+  thrown in C:\xampp\htdocs\beauty_salon\verify_otp.php on line 24
+[31-Jan-2025 08:56:52 UTC] Email: Vp7506591378@gmail.com, OTP: 33902, Current Time: 1738313812
+[31-Jan-2025 08:56:52 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'is_used' in 'where clause' in C:\xampp\htdocs\beauty_salon\verify_otp.php:24
+Stack trace:
+#0 C:\xampp\htdocs\beauty_salon\verify_otp.php(24): mysqli->prepare('SELECT * FROM o...')
+#1 {main}
+  thrown in C:\xampp\htdocs\beauty_salon\verify_otp.php on line 24
+[31-Jan-2025 08:56:52 UTC] Email: Vp7506591378@gmail.com, OTP: 33902, Current Time: 1738313812
+[31-Jan-2025 08:56:52 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'is_used' in 'where clause' in C:\xampp\htdocs\beauty_salon\verify_otp.php:24
+Stack trace:
+#0 C:\xampp\htdocs\beauty_salon\verify_otp.php(24): mysqli->prepare('SELECT * FROM o...')
+#1 {main}
+  thrown in C:\xampp\htdocs\beauty_salon\verify_otp.php on line 24
+[31-Jan-2025 08:56:53 UTC] Email: Vp7506591378@gmail.com, OTP: 33902, Current Time: 1738313813
+[31-Jan-2025 08:56:53 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'is_used' in 'where clause' in C:\xampp\htdocs\beauty_salon\verify_otp.php:24
+Stack trace:
+#0 C:\xampp\htdocs\beauty_salon\verify_otp.php(24): mysqli->prepare('SELECT * FROM o...')
+#1 {main}
+  thrown in C:\xampp\htdocs\beauty_salon\verify_otp.php on line 24
+[31-Jan-2025 08:56:53 UTC] Email: Vp7506591378@gmail.com, OTP: 33902, Current Time: 1738313813
+[31-Jan-2025 08:56:53 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'is_used' in 'where clause' in C:\xampp\htdocs\beauty_salon\verify_otp.php:24
+Stack trace:
+#0 C:\xampp\htdocs\beauty_salon\verify_otp.php(24): mysqli->prepare('SELECT * FROM o...')
+#1 {main}
+  thrown in C:\xampp\htdocs\beauty_salon\verify_otp.php on line 24
+[31-Jan-2025 08:56:53 UTC] Email: Vp7506591378@gmail.com, OTP: 33902, Current Time: 1738313813
+[31-Jan-2025 08:56:53 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'is_used' in 'where clause' in C:\xampp\htdocs\beauty_salon\verify_otp.php:24
+Stack trace:
+#0 C:\xampp\htdocs\beauty_salon\verify_otp.php(24): mysqli->prepare('SELECT * FROM o...')
+#1 {main}
+  thrown in C:\xampp\htdocs\beauty_salon\verify_otp.php on line 24
+[31-Jan-2025 08:56:53 UTC] Email: Vp7506591378@gmail.com, OTP: 33902, Current Time: 1738313813
+[31-Jan-2025 08:56:53 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'is_used' in 'where clause' in C:\xampp\htdocs\beauty_salon\verify_otp.php:24
+Stack trace:
+#0 C:\xampp\htdocs\beauty_salon\verify_otp.php(24): mysqli->prepare('SELECT * FROM o...')
+#1 {main}
+  thrown in C:\xampp\htdocs\beauty_salon\verify_otp.php on line 24
+[31-Jan-2025 08:56:53 UTC] Email: Vp7506591378@gmail.com, OTP: 33902, Current Time: 1738313813
+[31-Jan-2025 08:56:53 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'is_used' in 'where clause' in C:\xampp\htdocs\beauty_salon\verify_otp.php:24
+Stack trace:
+#0 C:\xampp\htdocs\beauty_salon\verify_otp.php(24): mysqli->prepare('SELECT * FROM o...')
+#1 {main}
+  thrown in C:\xampp\htdocs\beauty_salon\verify_otp.php on line 24
+[31-Jan-2025 08:56:53 UTC] Email: Vp7506591378@gmail.com, OTP: 33902, Current Time: 1738313813
+[31-Jan-2025 08:56:53 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'is_used' in 'where clause' in C:\xampp\htdocs\beauty_salon\verify_otp.php:24
+Stack trace:
+#0 C:\xampp\htdocs\beauty_salon\verify_otp.php(24): mysqli->prepare('SELECT * FROM o...')
+#1 {main}
+  thrown in C:\xampp\htdocs\beauty_salon\verify_otp.php on line 24
+[31-Jan-2025 08:56:54 UTC] Email: Vp7506591378@gmail.com, OTP: 33902, Current Time: 1738313814
+[31-Jan-2025 08:56:54 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'is_used' in 'where clause' in C:\xampp\htdocs\beauty_salon\verify_otp.php:24
+Stack trace:
+#0 C:\xampp\htdocs\beauty_salon\verify_otp.php(24): mysqli->prepare('SELECT * FROM o...')
+#1 {main}
+  thrown in C:\xampp\htdocs\beauty_salon\verify_otp.php on line 24
+[31-Jan-2025 08:56:54 UTC] Email: Vp7506591378@gmail.com, OTP: 33902, Current Time: 1738313814
+[31-Jan-2025 08:56:54 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'is_used' in 'where clause' in C:\xampp\htdocs\beauty_salon\verify_otp.php:24
+Stack trace:
+#0 C:\xampp\htdocs\beauty_salon\verify_otp.php(24): mysqli->prepare('SELECT * FROM o...')
+#1 {main}
+  thrown in C:\xampp\htdocs\beauty_salon\verify_otp.php on line 24
+[31-Jan-2025 08:56:54 UTC] Email: Vp7506591378@gmail.com, OTP: 33902, Current Time: 1738313814
+[31-Jan-2025 08:56:54 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'is_used' in 'where clause' in C:\xampp\htdocs\beauty_salon\verify_otp.php:24
+Stack trace:
+#0 C:\xampp\htdocs\beauty_salon\verify_otp.php(24): mysqli->prepare('SELECT * FROM o...')
+#1 {main}
+  thrown in C:\xampp\htdocs\beauty_salon\verify_otp.php on line 24
+[31-Jan-2025 08:56:54 UTC] Email: Vp7506591378@gmail.com, OTP: 33902, Current Time: 1738313814
+[31-Jan-2025 08:56:54 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'is_used' in 'where clause' in C:\xampp\htdocs\beauty_salon\verify_otp.php:24
+Stack trace:
+#0 C:\xampp\htdocs\beauty_salon\verify_otp.php(24): mysqli->prepare('SELECT * FROM o...')
+#1 {main}
+  thrown in C:\xampp\htdocs\beauty_salon\verify_otp.php on line 24
+[31-Jan-2025 08:56:54 UTC] Email: Vp7506591378@gmail.com, OTP: 33902, Current Time: 1738313814
+[31-Jan-2025 08:56:54 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'is_used' in 'where clause' in C:\xampp\htdocs\beauty_salon\verify_otp.php:24
+Stack trace:
+#0 C:\xampp\htdocs\beauty_salon\verify_otp.php(24): mysqli->prepare('SELECT * FROM o...')
+#1 {main}
+  thrown in C:\xampp\htdocs\beauty_salon\verify_otp.php on line 24
+[31-Jan-2025 08:56:55 UTC] Email: Vp7506591378@gmail.com, OTP: 33902, Current Time: 1738313815
+[31-Jan-2025 08:56:55 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'is_used' in 'where clause' in C:\xampp\htdocs\beauty_salon\verify_otp.php:24
+Stack trace:
+#0 C:\xampp\htdocs\beauty_salon\verify_otp.php(24): mysqli->prepare('SELECT * FROM o...')
+#1 {main}
+  thrown in C:\xampp\htdocs\beauty_salon\verify_otp.php on line 24
+[31-Jan-2025 08:56:55 UTC] Email: Vp7506591378@gmail.com, OTP: 33902, Current Time: 1738313815
+[31-Jan-2025 08:56:55 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'is_used' in 'where clause' in C:\xampp\htdocs\beauty_salon\verify_otp.php:24
+Stack trace:
+#0 C:\xampp\htdocs\beauty_salon\verify_otp.php(24): mysqli->prepare('SELECT * FROM o...')
+#1 {main}
+  thrown in C:\xampp\htdocs\beauty_salon\verify_otp.php on line 24
+[31-Jan-2025 08:56:55 UTC] Email: Vp7506591378@gmail.com, OTP: 33902, Current Time: 1738313815
+[31-Jan-2025 08:56:55 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'is_used' in 'where clause' in C:\xampp\htdocs\beauty_salon\verify_otp.php:24
+Stack trace:
+#0 C:\xampp\htdocs\beauty_salon\verify_otp.php(24): mysqli->prepare('SELECT * FROM o...')
+#1 {main}
+  thrown in C:\xampp\htdocs\beauty_salon\verify_otp.php on line 24
+[31-Jan-2025 08:56:55 UTC] Email: Vp7506591378@gmail.com, OTP: 33902, Current Time: 1738313815
+[31-Jan-2025 08:56:55 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'is_used' in 'where clause' in C:\xampp\htdocs\beauty_salon\verify_otp.php:24
+Stack trace:
+#0 C:\xampp\htdocs\beauty_salon\verify_otp.php(24): mysqli->prepare('SELECT * FROM o...')
+#1 {main}
+  thrown in C:\xampp\htdocs\beauty_salon\verify_otp.php on line 24
+[31-Jan-2025 08:56:55 UTC] Email: Vp7506591378@gmail.com, OTP: 33902, Current Time: 1738313815
+[31-Jan-2025 08:56:55 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'is_used' in 'where clause' in C:\xampp\htdocs\beauty_salon\verify_otp.php:24
+Stack trace:
+#0 C:\xampp\htdocs\beauty_salon\verify_otp.php(24): mysqli->prepare('SELECT * FROM o...')
+#1 {main}
+  thrown in C:\xampp\htdocs\beauty_salon\verify_otp.php on line 24
+[31-Jan-2025 08:56:56 UTC] Email: Vp7506591378@gmail.com, OTP: 33902, Current Time: 1738313816
+[31-Jan-2025 08:56:56 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'is_used' in 'where clause' in C:\xampp\htdocs\beauty_salon\verify_otp.php:24
+Stack trace:
+#0 C:\xampp\htdocs\beauty_salon\verify_otp.php(24): mysqli->prepare('SELECT * FROM o...')
+#1 {main}
+  thrown in C:\xampp\htdocs\beauty_salon\verify_otp.php on line 24
+[31-Jan-2025 08:57:00 UTC] Email: Vp7506591378@gmail.com, OTP: 33902, Current Time: 1738313820
+[31-Jan-2025 08:57:00 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'is_used' in 'where clause' in C:\xampp\htdocs\beauty_salon\verify_otp.php:24
+Stack trace:
+#0 C:\xampp\htdocs\beauty_salon\verify_otp.php(24): mysqli->prepare('SELECT * FROM o...')
+#1 {main}
+  thrown in C:\xampp\htdocs\beauty_salon\verify_otp.php on line 24
+[31-Jan-2025 08:59:45 UTC] Email: Vp7506591378@gmail.com, OTP: 33902, Current Time: 1738313985
+[31-Jan-2025 08:59:45 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'is_used' in 'where clause' in C:\xampp\htdocs\beauty_salon\verify_otp.php:24
+Stack trace:
+#0 C:\xampp\htdocs\beauty_salon\verify_otp.php(24): mysqli->prepare('SELECT * FROM o...')
+#1 {main}
+  thrown in C:\xampp\htdocs\beauty_salon\verify_otp.php on line 24
+[31-Jan-2025 08:59:46 UTC] Email: Vp7506591378@gmail.com, OTP: 33902, Current Time: 1738313986
+[31-Jan-2025 08:59:46 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'is_used' in 'where clause' in C:\xampp\htdocs\beauty_salon\verify_otp.php:24
+Stack trace:
+#0 C:\xampp\htdocs\beauty_salon\verify_otp.php(24): mysqli->prepare('SELECT * FROM o...')
+#1 {main}
+  thrown in C:\xampp\htdocs\beauty_salon\verify_otp.php on line 24
+[31-Jan-2025 08:59:46 UTC] Email: Vp7506591378@gmail.com, OTP: 33902, Current Time: 1738313986
+[31-Jan-2025 08:59:46 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'is_used' in 'where clause' in C:\xampp\htdocs\beauty_salon\verify_otp.php:24
+Stack trace:
+#0 C:\xampp\htdocs\beauty_salon\verify_otp.php(24): mysqli->prepare('SELECT * FROM o...')
+#1 {main}
+  thrown in C:\xampp\htdocs\beauty_salon\verify_otp.php on line 24
+[31-Jan-2025 08:59:46 UTC] Email: Vp7506591378@gmail.com, OTP: 33902, Current Time: 1738313986
+[31-Jan-2025 08:59:46 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'is_used' in 'where clause' in C:\xampp\htdocs\beauty_salon\verify_otp.php:24
+Stack trace:
+#0 C:\xampp\htdocs\beauty_salon\verify_otp.php(24): mysqli->prepare('SELECT * FROM o...')
+#1 {main}
+  thrown in C:\xampp\htdocs\beauty_salon\verify_otp.php on line 24
+[31-Jan-2025 08:59:46 UTC] Email: Vp7506591378@gmail.com, OTP: 33902, Current Time: 1738313986
+[31-Jan-2025 08:59:46 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'is_used' in 'where clause' in C:\xampp\htdocs\beauty_salon\verify_otp.php:24
+Stack trace:
+#0 C:\xampp\htdocs\beauty_salon\verify_otp.php(24): mysqli->prepare('SELECT * FROM o...')
+#1 {main}
+  thrown in C:\xampp\htdocs\beauty_salon\verify_otp.php on line 24
+[31-Jan-2025 08:59:46 UTC] Email: Vp7506591378@gmail.com, OTP: 33902, Current Time: 1738313986
+[31-Jan-2025 08:59:46 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'is_used' in 'where clause' in C:\xampp\htdocs\beauty_salon\verify_otp.php:24
+Stack trace:
+#0 C:\xampp\htdocs\beauty_salon\verify_otp.php(24): mysqli->prepare('SELECT * FROM o...')
+#1 {main}
+  thrown in C:\xampp\htdocs\beauty_salon\verify_otp.php on line 24
+[31-Jan-2025 09:00:08 UTC] Email: Vp7506591378@gmail.com, OTP: 33902, Current Time: 1738314008
+[31-Jan-2025 09:00:08 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'is_used' in 'where clause' in C:\xampp\htdocs\beauty_salon\verify_otp.php:24
+Stack trace:
+#0 C:\xampp\htdocs\beauty_salon\verify_otp.php(24): mysqli->prepare('SELECT * FROM o...')
+#1 {main}
+  thrown in C:\xampp\htdocs\beauty_salon\verify_otp.php on line 24
+[31-Jan-2025 09:00:08 UTC] Email: Vp7506591378@gmail.com, OTP: 33902, Current Time: 1738314008
+[31-Jan-2025 09:00:08 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'is_used' in 'where clause' in C:\xampp\htdocs\beauty_salon\verify_otp.php:24
+Stack trace:
+#0 C:\xampp\htdocs\beauty_salon\verify_otp.php(24): mysqli->prepare('SELECT * FROM o...')
+#1 {main}
+  thrown in C:\xampp\htdocs\beauty_salon\verify_otp.php on line 24
+[31-Jan-2025 10:16:17 Europe/Berlin] Email: Vp7506591378@gmail.com, OTP: 658899
+[31-Jan-2025 10:16:17 Europe/Berlin] Current Time: 1738314977
+[31-Jan-2025 10:16:17 Europe/Berlin] Invalid or expired OTP: 
+[31-Jan-2025 10:16:17 Europe/Berlin] Email: Vp7506591378@gmail.com, OTP: 658899
+[31-Jan-2025 10:16:17 Europe/Berlin] Current Time: 1738314977
+[31-Jan-2025 10:16:17 Europe/Berlin] Invalid or expired OTP: 
+[31-Jan-2025 10:16:18 Europe/Berlin] Email: Vp7506591378@gmail.com, OTP: 658899
+[31-Jan-2025 10:16:18 Europe/Berlin] Current Time: 1738314978
+[31-Jan-2025 10:16:18 Europe/Berlin] Invalid or expired OTP: 
+[31-Jan-2025 10:16:18 Europe/Berlin] Email: Vp7506591378@gmail.com, OTP: 658899
+[31-Jan-2025 10:16:18 Europe/Berlin] Current Time: 1738314978
+[31-Jan-2025 10:16:18 Europe/Berlin] Invalid or expired OTP: 
+[31-Jan-2025 10:16:18 Europe/Berlin] Email: Vp7506591378@gmail.com, OTP: 658899
+[31-Jan-2025 10:16:18 Europe/Berlin] Current Time: 1738314978
+[31-Jan-2025 10:16:18 Europe/Berlin] Invalid or expired OTP: 
+[31-Jan-2025 10:16:18 Europe/Berlin] Email: Vp7506591378@gmail.com, OTP: 658899
+[31-Jan-2025 10:16:18 Europe/Berlin] Current Time: 1738314978
+[31-Jan-2025 10:16:18 Europe/Berlin] Invalid or expired OTP: 
+[31-Jan-2025 10:16:18 Europe/Berlin] Email: Vp7506591378@gmail.com, OTP: 658899
+[31-Jan-2025 10:16:18 Europe/Berlin] Current Time: 1738314978
+[31-Jan-2025 10:16:18 Europe/Berlin] Invalid or expired OTP: 
+[31-Jan-2025 10:16:18 Europe/Berlin] Email: Vp7506591378@gmail.com, OTP: 658899
+[31-Jan-2025 10:16:18 Europe/Berlin] Current Time: 1738314978
+[31-Jan-2025 10:16:18 Europe/Berlin] Invalid or expired OTP: 
+[31-Jan-2025 11:09:42 Europe/Berlin] PHP Fatal error:  Uncaught Error: Undefined constant "index" in C:\xampp\htdocs\beauty_salon\verify_otp.php:41
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\beauty_salon\verify_otp.php on line 41
+[01-Feb-2025 05:32:51 Europe/Berlin] PHP Fatal error:  Maximum execution time of 120 seconds exceeded in C:\xampp\htdocs\beauty_salon\vendor\phpmailer\phpmailer\src\SMTP.php on line 1281
+[01-Feb-2025 05:33:31 Europe/Berlin] PHP Fatal error:  Maximum execution time of 120 seconds exceeded in C:\xampp\htdocs\beauty_salon\vendor\phpmailer\phpmailer\src\SMTP.php on line 1281
+[01-Feb-2025 05:33:38 Europe/Berlin] PHP Fatal error:  Maximum execution time of 120 seconds exceeded in C:\xampp\htdocs\beauty_salon\vendor\phpmailer\phpmailer\src\SMTP.php on line 1281
+[17-Feb-2025 09:49:19 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'beauty_salon.otp_verifications' doesn't exist in engine in C:\xampp\htdocs\beauty_salon\send_otp.php:30
+Stack trace:
+#0 C:\xampp\htdocs\beauty_salon\send_otp.php(30): mysqli->prepare('INSERT INTO otp...')
+#1 {main}
+  thrown in C:\xampp\htdocs\beauty_salon\send_otp.php on line 30
+[17-Feb-2025 09:49:53 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'beauty_salon.otp_verifications' doesn't exist in engine in C:\xampp\htdocs\beauty_salon\send_otp.php:30
+Stack trace:
+#0 C:\xampp\htdocs\beauty_salon\send_otp.php(30): mysqli->prepare('INSERT INTO otp...')
+#1 {main}
+  thrown in C:\xampp\htdocs\beauty_salon\send_otp.php on line 30
+[17-Feb-2025 09:49:53 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'beauty_salon.otp_verifications' doesn't exist in engine in C:\xampp\htdocs\beauty_salon\send_otp.php:30
+Stack trace:
+#0 C:\xampp\htdocs\beauty_salon\send_otp.php(30): mysqli->prepare('INSERT INTO otp...')
+#1 {main}
+  thrown in C:\xampp\htdocs\beauty_salon\send_otp.php on line 30
+[17-Feb-2025 09:49:54 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'beauty_salon.otp_verifications' doesn't exist in engine in C:\xampp\htdocs\beauty_salon\send_otp.php:30
+Stack trace:
+#0 C:\xampp\htdocs\beauty_salon\send_otp.php(30): mysqli->prepare('INSERT INTO otp...')
+#1 {main}
+  thrown in C:\xampp\htdocs\beauty_salon\send_otp.php on line 30
+[17-Feb-2025 09:49:54 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'beauty_salon.otp_verifications' doesn't exist in engine in C:\xampp\htdocs\beauty_salon\send_otp.php:30
+Stack trace:
+#0 C:\xampp\htdocs\beauty_salon\send_otp.php(30): mysqli->prepare('INSERT INTO otp...')
+#1 {main}
+  thrown in C:\xampp\htdocs\beauty_salon\send_otp.php on line 30
+[17-Feb-2025 09:49:54 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'beauty_salon.otp_verifications' doesn't exist in engine in C:\xampp\htdocs\beauty_salon\send_otp.php:30
+Stack trace:
+#0 C:\xampp\htdocs\beauty_salon\send_otp.php(30): mysqli->prepare('INSERT INTO otp...')
+#1 {main}
+  thrown in C:\xampp\htdocs\beauty_salon\send_otp.php on line 30
+[17-Feb-2025 14:24:25 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown database 'beauty_salon_db' in C:\xampp\htdocs\beauty_salon\db_connect.php:7
+Stack trace:
+#0 C:\xampp\htdocs\beauty_salon\db_connect.php(7): mysqli->__construct('localhost', 'root', Object(SensitiveParameterValue), 'beauty_salon_db')
+#1 C:\xampp\htdocs\beauty_salon\send_otp.php(10): require('C:\\xampp\\htdocs...')
+#2 {main}
+  thrown in C:\xampp\htdocs\beauty_salon\db_connect.php on line 7

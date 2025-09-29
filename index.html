@@ -1,0 +1,916 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Your Beauty </title>
+    <link rel="stylesheet" href="https://cdn.linearicons.com/free/1.0.0/icon-font.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="profile.css">
+    <link rel="stylesheet" href="service.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" integrity="sha512-9LHovrFIfA8D1a6QKL6xUZq3rKcNgD3V4XfeLFwLUSPA4v4nQib2hM0fCk8z88RGTQ8ZpmIs2pJY0V71u/leWQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/line-awesome/1.3.0/line-awesome/css/line-awesome.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper/swiper-bundle.min.css">
+
+    <style>
+        .user-icon {
+            cursor: pointer;
+            position: relative;
+            padding: 15px; /* Increased padding for better clickability */
+            z-index: 1000; /* Ensure it's above other elements */
+        }
+
+        .logout-button {
+            display: none;
+            position: absolute;
+            top: 40px;
+            right: 0;
+            background-color: #ff00aa;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            padding: 10px;
+            cursor: pointer;
+            font-size: 14px;
+            z-index: 1000;
+        }
+
+        .logout-button:hover {
+            background-color: #e6009c;
+        }
+
+        .nav-icons {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="container nav-container">
+            <a href="#home" class="logo">
+                <div>Book Your <span>Beauty</span></div>
+                <div>Fashion Step</div>
+            </a>
+            
+            <ul class="navlist">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#blog">Blog</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="#shop">Shop</a></li>
+                
+            </ul>
+            
+            
+            <div class="nav-icons">
+                <div class="menu-btn">
+                    <span class="lnr lnr-menu"></span>
+                </div>
+                <span class="lnr lnr-heart" id="wishlist-icon"></span>
+                <span class="lnr lnr-cart" id="cart-icon"></span>
+                <!-- User Icon and Logout Button -->
+                <div class="user-icon" onclick="toggleLogoutButton()">
+                    <span class="lnr lnr-user"></span>
+                    <button class="logout-button" id="logoutButton" onclick="logout()">Logout</button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <script>
+        // Function to toggle the visibility of the logout button
+        function toggleLogoutButton() {
+            const logoutButton = document.getElementById('logoutButton');
+            if (logoutButton.style.display === 'none' || logoutButton.style.display === '') {
+                logoutButton.style.display = 'block';
+            } else {
+                logoutButton.style.display = 'none';
+            }
+        }
+
+        // Function to handle logout
+        function logout() {
+            window.location.href = 'otp.html'; // Redirect to otp.html
+        }
+    </script>
+    
+
+    <section class="home" id="home">
+        <div class="overlay"></div> <!-- Gradient Overlay for a more premium feel -->
+        <div class="text-content">
+            <h2>Unleash Your Inner Beauty</h2>
+            <p>Step into a world of elegance and transformation. From flawless makeup to luxurious skincare, we bring out the best in you.
+                 Because you deserve to shine every day!</p>
+           
+        </div>
+        <div class="image-slider">
+            <img src="dipika.jpg" alt="Deepika Padukone">
+            <img src="katrina.jpg" alt="Katrina Kaif">
+            <img src="kajal.jpg" alt="Kajal Aggarwal">
+        </div>
+    </section>
+    
+    <script>
+        
+        let images = document.querySelectorAll('.image-slider img');
+        let index = 0;
+    
+        function slideImages() {
+            images.forEach(img => img.style.opacity = '0'); // Hide all images
+            images[index].style.opacity = '1'; // Show current image
+            index = (index + 1) % images.length;
+        }
+    
+        setInterval(slideImages, 3000); // Change image every 3 sec
+        slideImages();
+        document.addEventListener("DOMContentLoaded", function () {
+            let images = document.querySelectorAll(".image-slider img");
+        
+            images.forEach((img) => {
+                let positionX = 0;
+                let positionY = 0;
+                let directionX = 1;
+                let directionY = 1;
+        
+                setInterval(() => {
+                    positionX += 1 * directionX;
+                    positionY += 1 * directionY;
+                    img.style.objectPosition = `${positionX}% ${positionY}%`;
+        
+                    if (positionX >= 100 || positionX <= 0) {
+                        directionX *= -1;
+                    }
+                    if (positionY >= 100 || positionY <= 0) {
+                        directionY *= -1;
+                    }
+                }, 50);
+                
+            });
+        });
+        
+    </script>
+    
+    
+    <div id="chatbot-container">
+        <div id="chatbot-header">
+            <h3>Chatbot</h3>
+            <button id="chatbot-toggle">_</button>
+        </div>
+        <div id="chatbot-body">
+            <div id="chatbot-messages"></div>
+            <div id="chatbot-input">
+                <input type="text" id="user-input" placeholder="Type your message..." />
+                <button id="send-btn">Send</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const chatbotToggle = document.getElementById("chatbot-toggle");
+        const chatbotBody = document.getElementById("chatbot-body");
+        const messagesContainer = document.getElementById("chatbot-messages");
+        const userInput = document.getElementById("user-input");
+        const sendButton = document.getElementById("send-btn");
+
+        // Predefined bot responses
+        const botResponses = {
+            
+            hello: "Hi there! How can I assist you today?",
+            services: "We offer makeup services, hair styling, henna designs and nail art! But for now only makeup service services are avialable.",
+            price: "Our services start at 1500. Let us know which service you're interested in.",
+            thanks: "You're welcome! Have a great day!",
+            default: "I'm sorry, I don't understand that. Could you please rephrase?",
+            booking: "You can book an appointment by visiting our booking page or let me know your preferred time and I'll assist you.",
+            location: "We're located at india(Mumbai). Feel free to stop by or book an appointment online!",
+            payment: "We accept various payment method razorpay, credit/debit cards, and cash on delivery.",
+            reviews: "We'd love to hear from you! ",
+            dailyMakeup:"great choice for daily use! The price for daily makeup is 1500",
+            weddingMakeup:"23000",
+            partyMakeup:"4000",
+            matteMakeup:"3500",
+            products: "We dont have a wide range of beauty products available on our website. Would you like to see our product catalog?",
+            appointment: "Sure! Let me help you with your appointment details. When would you like to book?",
+            cancel: "If you need to cancel or reschedule your appointment, please let me know the date and time, and I'll take care of it.",
+            contact: "You can contact us through our contact page for any inquiries."
+           
+            
+        };
+
+        // Toggle chatbot visibility
+        chatbotToggle.addEventListener("click", () => {
+            chatbotBody.style.display = chatbotBody.style.display === "block" ? "none" : "block";
+        });
+        
+
+        // Add message to the chatbot
+        function addMessage(content, isUser = true) {
+            const message = document.createElement("div");
+            message.className = `message ${isUser ? "user-message" : "bot-message"}`;
+            message.textContent = content;
+            messagesContainer.appendChild(message);
+            messagesContainer.scrollTop = messagesContainer.scrollHeight; // Auto-scroll
+        }
+
+        // Handle user input
+        sendButton.addEventListener("click", () => {
+            const userText = userInput.value.trim();
+            if (userText) {
+                addMessage(userText); // Display user message
+                userInput.value = ""; // Clear input
+
+                // Bot response logic
+                const botReply = botResponses[userText.toLowerCase()] || botResponses.default;
+                setTimeout(() => addMessage(botReply, false), 500); // Simulate bot typing delay
+            }
+        });
+    </script>
+
+    <section class="full-width-section">
+        <div class="full-width-content">
+            <div class="full-width-text">
+                <h2>Experience Beauty Like Never Before</h2>
+                <p>At <strong>Book Your Beauty</strong>, we bring out the best version of you. 
+                    Our team of expert makeup artists and beauty professionals specialize 
+                    in **makeup, skincare, and henna artistry**, ensuring that every individual
+                     feels radiant and confident. Whether it's a **bridal glow**, **party glam**, or
+                      an **everyday elegance**, we create personalized experiences just for you.</p>
+                      <a href="discover-more.html">Discover More</a>
+
+            </div>
+            <div class="full-width-image">
+
+                <img src="about.jpg" alt="Beauty Makeup">
+            </div>
+        </div>
+    </section>
+    
+    
+
+    <section class="services" id="services">
+        <div class="title">
+            <h2>Our Makeup Services</h2>
+        </div>
+        <div class="container services-container">
+            
+            <div class="col">
+                <img src="service1.jpg" alt="Service 1">
+                <div class="info">
+                    <h4>Daily Makeup</h4>
+                    <ul>
+                        <li>5000</li>
+                        <li class="dis">7000</li>
+                    </ul>
+                    <a href="service.html?service=Daily Makeup&price=2000&discount=1500">Book Service</a>
+                </div>
+            </div>
+            <div class="col">
+                <div class="info">
+                    <h4>Party Makeup</h4>
+                    <ul>
+                        <li>12000</li>
+                        <li class="dis">15000</li>
+                    </ul>
+                    <a href="service.html?service=Party Makeup&price=5000&discount=4000">Book Service</a>
+                </div>
+                <img src="service2.jpg" alt="">
+            </div>
+            <div class="col">
+                <img src="service3.jpg" alt="Service 3">
+                <div class="info">
+                    <h4>Matte Makeup</h4>
+                    <ul>
+                        <li>9000</li>
+                        <li class="dis">10000</li>
+                    </ul>
+                    <a href="service.html?service=Matte Makeup&price=4000&discount=3500">Book Service</a>
+                </div>
+            </div>
+            <div class="col">
+                <div class="info">
+                    <h4>Wedding Makeup</h4>
+                    <ul>
+                        <li>23000</li>
+                        <li class="dis">25000</li>
+                    </ul>
+                    <a href="service.html?service=Wedding Makeup&price=10000&discount=9000">Book Service</a>
+                </div>
+                <img src="service4.jpg" alt="">
+            </div>
+        </div>
+    </section>
+
+    <section class="shop" id="shop">
+        <div class="container shop-container">
+            <div class="title">
+                <h2>Our Products</h2>
+            </div>
+            <div class="swiper shop-swiper">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <div class="box">
+                            <div class="image">
+                                <a href="product_detail.php?id=1">
+                                    <img src="shop (2).png" alt="Loveli Exfoliating Scrub">
+                                </a>
+                                <div class="add">
+                                    <span class="lnr lnr-cart" aria-label="Add to cart"></span>
+                                    <span class="lnr lnr-heart" aria-label="Add to favorites"></span>
+                                
+
+                                </div>
+                            </div>
+                            <div class="info">
+                                <p>Sunblock</p>
+                                <h3>Loveli Whitening Facial</h3>
+                                <span>499</span>
+                            </div>
+                            <div class="actions">
+                                <a href="product_detail.php?id=1" class="btn buy-now">Buy Now</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="box">
+                            <div class="image">
+                                <a href="product_detail.php?id=2">
+                                    <img src="shop (3).png" alt="Loveli Exfoliating Scrub">
+                                </a>
+
+                                <div class="add">
+                                    <span class="lnr lnr-cart" aria-label="Add to cart"></span>
+                                    <span class="lnr lnr-heart" aria-label="Add to favorites"></span>
+
+                                </div>
+                            </div>
+                            <div class="info">
+                                <p>Brightening Cream</p>
+                                <h3>Loveli Brightening Cream</h3>
+                                <span>599</span>
+                            </div>
+                            <div class="actions">
+                                <a href="product_detail.php?id=2" class="btn buy-now">Buy Now</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="box">
+                            <div class="image">
+                                <a href="product_detail.php?id=3">
+                                    <img src="shop (4).png" alt="Loveli Exfoliating Scrub">
+                                </a>  
+                                <div class="add">
+                                    <span class="lnr lnr-cart" aria-label="Add to cart"></span>
+                                    <span class="lnr lnr-heart" aria-label="Add to favorites"></span>
+
+                                </div>
+                            </div>
+                            <div class="info">
+                                <p>Exfoliating Scrub</p>
+                                <h3>Loveli Exfoliating Scrub</h3>
+                                <span>399</span>
+                            </div>
+                            <div class="actions">
+                                <a href="product_detail.php?id=3" class="btn buy-now">Buy Now</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="box">
+                            <div class="image">
+                                <a href="product_detail.php?id=4">
+                                    <img src="shop (5).png" alt="Loveli Exfoliating Scrub">
+                                </a>
+                                <div class="add">
+                                    <span class="lnr lnr-cart" aria-label="Add to cart"></span>
+                                    <span class="lnr lnr-heart" aria-label="Add to favorites"></span>
+                                   
+                                </div>
+                            </div>
+                            <div class="info">
+                                <p>Moisturizing Lotion</p>
+                                <h3>Loveli Moisturizing Lotion</h3>
+                                <span>689</span>
+                            </div>
+                            <div class="actions">
+                                <a href="product_detail.php?id=4" class="btn buy-now">Buy Now</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="box">
+                            <div class="image">
+                                <a href="product_detail.php?id=5">
+                                    <img src="shop (6).png" alt="Loveli Exfoliating Scrub">
+                                </a>
+                                <div class="add">
+                                    <span class="lnr lnr-cart" aria-label="Add to cart"></span>
+                                    <span class="lnr lnr-heart" aria-label="Add to favorites"></span>
+
+                                </div>
+                            </div>
+                            <div class="info">
+                                <p>Anti-Aging Serum</p>
+                                <h3>Loveli Anti-Aging Serum</h3>
+                                <span>999</span>
+                            </div>
+                            <div class="actions">
+                                <a href="product_detail.php?id=5" class="btn buy-now">Buy Now</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="box">
+                            <div class="image">
+                                <a href="product_detail.php?id=6">
+                                    <img src="shop (7).png" alt="Loveli Exfoliating Scrub">
+                                </a>   
+                                <div class="add">
+                                    <span class="lnr lnr-cart" aria-label="Add to cart"></span>
+                                    <span class="lnr lnr-heart" aria-label="Add to favorites"></span>
+                                    
+                                </div>
+                            </div>
+                            <div class="info">
+                                <p>Hydrating Gel</p>
+                                <h3>Loveli Hydrating Gel</h3>
+                                <span>599</span>
+                            </div>
+                            <div class="actions">
+                                <a href="product_detail.php?id=6" class="btn buy-now">Buy Now</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="box">
+                            <div class="image">
+                                <a href="product_detail.php?id=7">
+                                    <img src="shop (8).png" alt="Loveli Exfoliating Scrub">
+                                </a>    
+                                <div class="add">
+                                    <span class="lnr lnr-cart" aria-label="Add to cart"></span>
+                                    <span class="lnr lnr-heart" aria-label="Add to favorites"></span>
+                                    
+                                </div>
+                            </div>
+                            <div class="info">
+                                <p>Cleansing Oil</p>
+                                <h3>Loveli Cleansing Oil</h3>
+                                <span>479</span>
+                            </div>
+                            <div class="actions">
+                                <a href="product_detail.php?id=7" class="btn buy-now">Buy Now</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="box">
+                            <div class="image">
+                                <a href="product_detail.php?id=8">
+                                    <img src="shop (9).png" alt="Loveli Exfoliating Scrub">
+                                </a>    
+                                <div class="add">
+                                    <span class="lnr lnr-cart" aria-label="Add to cart"></span>
+                                    <span class="lnr lnr-heart" aria-label="Add to favorites"></span>
+                                    
+                                </div>
+                            </div>
+                            <div class="info">
+                                <p>Revitalizing Cream</p>
+                                <h3>Loveli Revitalizing Cream</h3>
+                                <span>689</span>
+                            </div>
+                            <div class="actions">
+                                <a href="product_detail.php?id=8" class="btn buy-now">Buy Now</a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Add more swiper slides as needed -->
+                </div>
+            </div>
+        </div>
+       
+    </section>
+    <script src="https://checkout.razorpay.com/v1/checkout.js"></script>    
+    <div class="add">
+        <!-- Heart Icon -->
+        <svg
+            class="lnr lnr-heart"
+            xmlns="http://www.w3.org/2000/svg"
+            viewbox="0 0 24 24"
+            width="24"
+            height="24"
+        >
+        
+            <path
+                d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"
+            />
+        </svg>
+    
+        <!-- Cart Icon -->
+        <svg
+            class="lnr lnr-cart"
+            xmlns="http://www.w3.org/2000/svg"
+            viewbox="0 0 24 24"
+            width="24"
+            height="24"
+        >
+            <path
+                d="M7 18c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zM7.31 14h9.87l1.68-6H5.34l1.97 6zM7.26 4h9.49c.37 0 .67.26.74.62L20.9 13.9c.05.18.1.37.1.55 0 .83-.67 1.5-1.5 1.5H7.31C6.49 16 5.8 15.32 5.66 14.5L4 6H2V4h4l1.26 5h9.46L17 6H7.26L6.5 3.5H4v2h2.5l.76 1z"
+            />
+        </svg>
+    </div>
+    
+    
+    <!--Experts-->
+    <section class="experts">
+        <div class="title">
+            <h2>Our Experts</h2>
+        </div>
+        <div class="container experts-container">
+            <div class="box">
+                <div class="image">
+                    <img src="expert (1).jpg" alt="Anjali - Henna Artist">
+                    <div class="social">
+                        <i class="fa-brands fa-facebook"></i>
+                        <i class="fa-brands fa-instagram"></i>
+                        <i class="fa-brands fa-twitter"></i>
+                        <i class="fa-brands fa-linkedin"></i>
+                    </div>
+                    <span></span>
+                </div>
+                <div class="info">
+                    <h3>Anjali</h3>
+                    <span>Henna Artist</span>
+                    <div class="rating">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                </div>
+            </div>
+    
+            <div class="box">
+                <div class="image">
+                    <img src="expert (2).jpg" alt="Nazmin - Makeup Artist">
+                    <div class="social">
+                        <i class="fa-brands fa-facebook"></i>
+                        <i class="fa-brands fa-instagram"></i>
+                        <i class="fa-brands fa-twitter"></i>
+                        <i class="fa-brands fa-linkedin"></i>
+                    </div>
+                    <span></span>
+                </div>
+                <div class="info">
+                    <h3>Nazmin</h3>
+                    <span>Makeup Artist</span>
+                    <div class="rating">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                </div>
+            </div>
+    
+            <div class="box">
+                <div class="image">
+                    <img src="expert (3).jpg" alt="Swati - Nail Artist">
+                    <div class="social">
+                        <i class="fa-brands fa-facebook"></i>
+                        <i class="fa-brands fa-instagram"></i>
+                        <i class="fa-brands fa-twitter"></i>
+                        <i class="fa-brands fa-linkedin"></i>
+                    </div>
+                    <span></span>
+                </div>
+                <div class="info">
+                    <h3>Swati</h3>
+                    <span>Nail Artist</span>
+                    <div class="rating">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                </div>
+            </div>
+    
+            <div class="box">
+                <div class="image">
+                    <img src="expert (4).jpg" alt="Riddhi - Hairstylist">
+                    <div class="social">
+                        <i class="fa-brands fa-facebook"></i>
+                        <i class="fa-brands fa-instagram"></i>
+                        <i class="fa-brands fa-twitter"></i>
+                        <i class="fa-brands fa-linkedin"></i>
+                    </div>
+                    <span></span>
+                </div>
+                <div class="info">
+                    <h3>Riddhi</h3>
+                    <span>Hairstylist</span>
+                    <div class="rating">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    </section>
+    <!--BLOG-->
+    <section class="blog">
+        <div class="title">
+            <h2>Our Blog</h2>
+        </div>
+        <div class="container blog-container">
+            <div class="box">
+                <div class="image">
+                    <img src="blog (1).jpg" alt="Blog post thumbnail - Peoples number one choice">
+                    <div class="tag">
+                        <span>20</span>
+                        <s>JUN</s>
+                    </div>
+                </div>
+                <div class="detail">
+                    <h3>Peoples number one choice</h3>
+                    <div class="respnc">
+                        <span>222 <i class="fa-solid fa-thumbs-up"></i></span>
+                        <span>42 <i class="fa-solid fa-comment"></i></span>
+                    </div>
+                    <p>Discover the hottest makeup trends for this year! From bold eyes to natural skin finishes, elevate your style with our expert tips and tricks.</p>
+                </div>
+            </div>
+            <div class="box">
+                <div class="image">
+                    <img src="blog (2).jpg" alt="Blog post thumbnail - Peoples number one choice">
+                    <div class="tag">
+                        <span>20</span>
+                        <s>JUL</s>
+                    </div>
+                </div>
+                <div class="detail">
+                    <h3>Top 10 Party Makeup Hacks</h3>
+                    <div class="respnc">
+                        <span>249 <i class="fa-solid fa-thumbs-up"></i></span>
+                        <span>82 <i class="fa-solid fa-comment"></i></span>
+                    </div>
+                    <p>Your big day deserves a flawless look! Explore our step-by-step guide to achieving radiant, long-lasting wedding makeup for every bride-to-be.</p>
+                </div>
+            </div>
+            <div class="box">
+                <div class="image">
+                    <img src="blog (3).jpg" alt="Blog post thumbnail - Peoples number one choice">
+                    <div class="tag">
+                        <span>20</span>
+                        <s>JUN</s>
+                    </div>
+                </div>
+                <div class="detail">
+                    <h3>Wedding Makeup: A Bride’s Guide</h3>
+                    <div class="respnc">
+                        <span>199 <i class="fa-solid fa-thumbs-up"></i></span>
+                        <span>30 <i class="fa-solid fa-comment"></i></span>
+                    </div>
+                    <p>Planning your big day? Discover the ultimate wedding makeup guide, including tips to ensure a flawless, camera-ready look for every bride.</p>
+                </div>
+            </div>
+            <div class="box">
+                <div class="image">
+                    <img src="blog (4).jpg" alt="Blog post thumbnail - Peoples number one choice">
+                    <div class="tag">
+                        <span>20</span>
+                        <s>JUN</s>
+                    </div>
+                </div>
+                <div class="detail">
+                    <h3>The Art of Henna: A Timeless Tradition</h3>
+                    <div class="respnc">
+                        <span>367 <i class="fa-solid fa-thumbs-up"></i></span>
+                        <span>94 <i class="fa-solid fa-comment"></i></span>
+                    </div>
+                    <p>Steal the show at any event with our expert party makeup hacks! From smokey eyes to glossy lips, we’ve got you covered for a stunning look.</p>
+                </div>
+            </div>
+        </div>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+    </section>
+    
+    <section class="contact" id="contact">
+        <div class="container contact-container">
+            <div class="left col">
+                <div class="title">
+                    <h2>Get in touch</h2>  
+                </div>
+                <form id="contact-form" action="save_contact.php" method="POST">
+                    <div class="form-name">
+                        <input type="text" name="name" class="input-field" placeholder="Enter your Name" required>
+                        <input type="email" name="email" class="input-field" placeholder="Enter your Email" required>
+                    </div>
+                    <input type="text" name="subject" class="input-field" placeholder="Subject" required>
+                    <textarea name="message" class="input-field" cols="30" rows="10" placeholder="Enter your message" required></textarea> 
+                    <button type="submit" class="btn">Send Message<span></span></button>
+                </form>
+            </div>
+       
+            <div class="right col">
+                <iframe  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d241317.03900799053!2d72.
+                88118615!3d19.082250749999996!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7c6306644edc1%3A0x5da4ed8f8d648c69!
+                2sMumbai%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1721876757917!5m2!1sen!2sin" 
+                width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                <p> Welcome to our beauty salon, where elegance meets perfection. We are dedicated to providing top-quality beauty and makeup services in the heart of Mumbai. Whether you're 
+                    preparing for a special occasion or seeking daily beauty care, our team ensures you leave feeling confident and beautiful.</p>
+                <span> <strong>Contact Us:</strong><br>
+                    <strong>Phone:</strong> 012345678<br>
+                    <strong>Email:</strong> <a href="mailto:anjali@gmail.com">anjali@gmail.com</a><br>
+                    <strong>Address:</strong> Mumbai, Maharashtra
+                </span>
+            </div>
+        </div>
+    </section> 
+<script>
+    document.getElementById("contact-form").addEventListener("submit", async (event) => {
+        event.preventDefault(); // Prevent the default form submission
+    
+        const formData = new FormData(event.target);
+    
+        try {
+            const response = await fetch(event.target.action, {
+                method: "POST",
+                body: formData,
+            });
+    
+            const result = await response.json();
+            alert(result.message);
+        } catch (error) {
+            alert("Message sent.");
+            console.error("Error:", error);
+        }
+    });
+</script>
+    
+    <!--footer-->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="box">
+                <a href="#home" class="logo">
+                    <div><span>Book Your Beauty</span></div>
+                    <div>Fashion Steps</div>
+                </a>
+                <p>  Discover a world of beauty and elegance at Fashion Steps. 
+                    Our mission is to bring out the best in you with top-notch beauty services tailored to your needs. 
+                    Join us to experience luxury and style at its finest.</p>
+            </div>
+            <div class="box">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="">Services</a></li>
+                    <li><a href="">Privacy Policy</a></li>
+                    <li><a href="">Terms & Conditions</a></li>
+                    <li><a href="">Bookings</a></li>
+                    <li><a href="">Discounts</a></li>
+                </ul>
+            </div>
+            <div class="box">
+                <h4>Newsletter</h4>
+                <p>Stay updated with our latest products and discounts</p>
+                <form action="" class="newsletter">
+                    <label for="newsletter-email" class="sr-only">Email</label>
+                    <input type="email" name="email" id="newsletter-email" placeholder="Enter your email">
+                    <button type="submit" class="btn"><span class="lnr lnr-arrow-right"></span></button>
+                </form>
+            </div>
+            <div class="box">
+                <h4>Follow Us</h4>
+                <p>Follow us on social media platforms</p>
+                <div class="social">
+                    <a href="https://facebook.com" target="_blank" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+                <a href="https://instagram.com" target="_blank" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                <a href="https://twitter.com" target="_blank" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+                <a href="https://linkedin.com" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+    <div class="copyright">
+        <p>Copyright &copy; 2025 All rights reserved. 
+        </p>
+    </div>
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="https://cdn.linearicons.com/free/1.0.0/svgembedder.min.js"></script>
+    <script src="script.js"></script>
+    <script src="service.js"></script>
+    <script src="profile.js"></script>
+    <script src="checkout.js"></script>
+    <script>
+        const products = [
+          { id: 1, name: "Loveli Whitening Facial", price: 30, img: "shop (2).png" },
+          { id: 2, name: "Loveli Brightening Cream", price: 25, img: "shop (3).png" },
+          { id: 3, name: "Loveli Exfoliating Scrub", price: 20, img: "shop (4).png" },
+          { id: 4, name: "Loveli Moisturizing Lotion", price: 22, img: "shop (5).png" },
+          { id: 5, name: "Loveli Anti-Aging Serum", price: 35, img: "shop (6).png" },
+          { id: 6, name: "Loveli Anti-Aging Serum", price: 39, img: "shop (7).png" },
+          { id: 7, name: "Loveli Anti-Aging Serum", price: 45, img: "shop (8).png" },
+          { id: 8, name: "Loveli Anti-Aging Serum", price: 55, img: "shop (9).png" },
+          // Add more products here
+      ];
+      
+      // Define arrays to hold wishlist and cart items
+let wishlist = [];
+let cart = [];
+
+// Helper function to update modals
+function updateModal(modalId, items) {
+    const modal = document.getElementById(modalId);
+    const list = modal.querySelector('ul');
+    list.innerHTML = ''; // Clear previous items
+
+    items.forEach(item => {
+        const li = document.createElement('li');
+        li.textContent = item.name;
+        list.appendChild(li);
+    });
+}
+
+// Handle wishlist functionality
+document.querySelectorAll('.lnr-heart').forEach((heart, index) => {
+    heart.addEventListener('click', () => {
+        const product = {
+            id: index + 1,
+            name: heart.closest('.box').querySelector('.info h3').textContent
+        };
+
+        if (!wishlist.find(item => item.id === product.id)) {
+            wishlist.push(product);
+            heart.style.color = 'red'; // Highlight the heart icon
+        } else {
+            wishlist = wishlist.filter(item => item.id !== product.id);
+            heart.style.color = ''; // Reset the heart icon color
+        }
+
+        updateModal('wishlist-modal', wishlist);
+    });
+});
+
+// Handle cart functionality
+document.querySelectorAll('.lnr-cart').forEach((cartIcon, index) => {
+    cartIcon.addEventListener('click', () => {
+        const product = {
+            id: index + 1,
+            name: cartIcon.closest('.box').querySelector('.info h3').textContent
+        };
+
+        if (!cart.find(item => item.id === product.id)) {
+            cart.push(product);
+            cartIcon.style.color = 'red'; // Highlight the cart icon
+        } else {
+            cart = cart.filter(item => item.id !== product.id);
+            cartIcon.style.color = ''; // Reset the cart icon color
+        }
+
+        updateModal('cart-modal', cart);
+    });
+});
+
+// Show and close modals
+document.querySelector('.lnr-heart').addEventListener('click', () => {
+    document.getElementById('wishlist-modal').style.display = 'block';
+});
+document.querySelector('.lnr-cart').addEventListener('click', () => {
+    document.getElementById('cart-modal').style.display = 'block';
+});
+document.getElementById('close-wishlist').addEventListener('click', () => {
+    document.getElementById('wishlist-modal').style.display = 'none';
+});
+document.getElementById('close-cart').addEventListener('click', () => {
+    document.getElementById('cart-modal').style.display = 'none';
+});
+
+// Proceed to payment (for demo, alert message)
+document.getElementById('proceed-payment-btn').addEventListener('click', () => {
+    alert('Proceeding to payment...');
+    cart = []; // Clear the cart after proceeding
+    updateModal('cart-modal', cart);
+});
+
+    </script>
+    
+</body>
+</html>
